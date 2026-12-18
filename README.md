@@ -4,5 +4,5 @@
 
 <p align="center">
   ✨ <em>Stay hungry, stay foolish.</em><br />
-  🎵 <em>Keep singing, keep shining.</em>
+  🎵 <em>Shine freely, shine brighter.</em>
 </p>
